@@ -25,10 +25,11 @@
             {
               devHost = {
                 extraPackages = with pkgs; [
-                  inkscape
-                  xca
                   claude-code
+                  cloudflared
+                  inkscape
                   omniwm
+                  xca
                 ];
               };
             }

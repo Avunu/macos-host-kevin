@@ -30,6 +30,7 @@
                 extraPackages = with pkgs; [
                   claude-code
                   cloudflared
+                  deskflow
                   inkscape
                   omniwm
                   xca

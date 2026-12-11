@@ -23,6 +23,9 @@
           (
             { pkgs, ... }:
             {
+              # tailscaled as a launchd daemon, with the `tailscale` CLI.
+              services.tailscale.enable = true;
+
               devHost = {
                 extraPackages = with pkgs; [
                   claude-code

@@ -32,6 +32,7 @@
                   cloudflared
                   deskflow
                   inkscape
+                  lan-mouse
                   omniwm
                   xca
                 ];
